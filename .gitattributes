@@ -1,0 +1,9 @@
+# Preserve original evidence and exported results byte for byte.
+Cases/** -text
+Extracted/** -text
+Results/*.csv -text
+Results/*.log -text
+Results/Prefetch/** -text
+Screenshots/Report/** -text
+
+Cases/Lab12-Data-Leakage/autopsy.db filter=lfs diff=lfs merge=lfs -text

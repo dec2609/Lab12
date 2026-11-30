@@ -1,0 +1,182 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<dfxml xmloutputversion='1.0'>
+  <metadata 
+  xmlns='http://www.forensicswiki.org/wiki/Category:Digital_Forensics_XML' 
+  xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' 
+  xmlns:dc='http://purl.org/dc/elements/1.1/'>
+    <dc:type>Carve Report</dc:type>
+  </metadata>
+  <creator>
+    <package>PhotoRec</package>
+    <version>7.1</version>
+    <build_environment>
+      <compiler>GCC 6.4, Cygwin 2009.0</compiler>
+      <library name='libext2fs' version='1.43.1'/>
+      <library name='libewf' version='20140608'/>
+      <library name='libjpeg' version='libjpeg-turbo-1.5.0'/>
+      <library name='libntfs' version='10:0:0'/>
+      <library name='zlib' version='1.2.11'/>
+    </build_environment>
+    <execution_environment>
+      <os_sysname>Windows</os_sysname>
+      <os_release>Windows 8 (9200)</os_release>
+      <os_version>Windows 8 (9200)</os_version>
+      <host>DESKTOP-KEKALFR</host>
+      <arch>x86_64</arch>
+      <uid>197609</uid>
+      <start_time>2026-11-29T11:32:29-0800</start_time>
+    </execution_environment>
+  </creator>
+  <source>
+    <image_filename>C:\Users\student\AppData\Local\Temp\Autopsy\lab12-data-leakage_20261117_193924\Temp\PhotoRec Carver\1_11-29-2026-11-30-32-0497\Unalloc_211630_106061824_14444470272</image_filename>
+    <sectorsize>512</sectorsize>
+    <image_size>526614528</image_size>
+    <volume>
+      <byte_runs>
+        <byte_run offset='0' img_offset='0' len='526614528'/>
+      </byte_runs>
+    </volume>
+  </source>
+  <configuration>
+  </configuration>
+  <fileobject>
+    <filename>f0537808.jpg</filename>
+    <filesize>4688</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275357696' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0537824.jpg</filename>
+    <filesize>14340</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275365888' len='16384'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0537952.jpg</filename>
+    <filesize>12827</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275431424' len='16384'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0537984.jpg</filename>
+    <filesize>5091</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275447808' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0538000.jpg</filename>
+    <filesize>4110</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275456000' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0538048.jpg</filename>
+    <filesize>8919</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275480576' len='16384'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0538480.jpg</filename>
+    <filesize>5570</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275701760' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0538496.jpg</filename>
+    <filesize>5390</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275709952' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0538512.jpg</filename>
+    <filesize>5034</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275718144' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0538528.jpg</filename>
+    <filesize>7308</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275726336' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0538544.jpg</filename>
+    <filesize>6098</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275734528' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0538560.jpg</filename>
+    <filesize>4890</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275742720' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0538576.jpg</filename>
+    <filesize>4320</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275750912' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0538640.jpg</filename>
+    <filesize>4352</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='275783680' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0598416.jpg</filename>
+    <filesize>14903</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='306388992' len='16384'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0598704.jpg</filename>
+    <filesize>5247</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='306536448' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0598720.jpg</filename>
+    <filesize>5614</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='306544640' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0598768.jpg</filename>
+    <filesize>4586</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='306569216' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0598848.jpg</filename>
+    <filesize>4540</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='306610176' len='8192'/>
+    </byte_runs>
+  </fileobject>
+  <fileobject>
+    <filename>f0649872.jpg</filename>
+    <filesize>2119</filesize>
+    <byte_runs>
+      <byte_run offset='0' img_offset='332734464' len='8192'/>
+    </byte_runs>
+  </fileobject>
+</dfxml>

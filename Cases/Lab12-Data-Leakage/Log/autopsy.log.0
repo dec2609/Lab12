@@ -1,0 +1,162 @@
+2026-11-29 10:32:57.622 org.sleuthkit.autopsy.centralrepository.datamodel.RdbmsCentralRepo upgradeSchema
+INFO: Central Repository is up to date
+2026-11-29 10:32:58.163 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: Starting local Solr SOLR8 server
+2026-11-29 10:32:58.189 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-11-29 10:32:58.189 org.sleuthkit.autopsy.keywordsearch.Server startLocalSolr
+INFO: Local Solr SOLR8 server is already running
+2026-11-29 10:32:58.198 org.sleuthkit.autopsy.keywordsearch.Server isLocalSolrRunning
+INFO: Solr server is running
+2026-11-29 10:32:58.274 org.sleuthkit.autopsy.keywordsearch.Server$Collection <init>
+INFO: Using Solr document queue size = 30
+2026-11-29 10:33:05.324 org.sleuthkit.autopsy.imagegallery.datamodel.DrawableDB setPragmas
+INFO: sqlite-jdbc version 3.49.1.0 loaded in native mode
+2026-11-29 10:33:15.795 org.sleuthkit.autopsy.progress.LoggingProgressIndicator progress
+INFO: Retrieving images for case: autopsy.db...
+2026-11-29 10:33:15.796 org.sleuthkit.autopsy.casemodule.Case openAsCurrentCase
+INFO: Opened Lab12-Data-Leakage (lab12-data-leakage_20261117_193924) in C:\Lab12\Cases\Lab12-Data-Leakage as the current case
+2026-11-29 10:33:15.796 org.sleuthkit.autopsy.progress.LoggingProgressIndicator progress
+INFO: Opening all filesystems for image: cfreds_2015_data_leakage_pc.E01...
+2026-11-29 10:33:19.089 org.sleuthkit.autopsy.corecomponents.DataContentViewerHex <init>
+INFO: Created HexView instance: org.sleuthkit.autopsy.corecomponents.DataContentViewerHex[,0,0,0x0,invalid,layout=javax.swing.GroupLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=java.awt.Dimension[width=100,height=58]]
+2026-11-29 10:33:20.654 org.sleuthkit.autopsy.contentviewers.MediaFileViewer <init>
+INFO: Created MediaView instance: org.sleuthkit.autopsy.contentviewers.MediaFileViewer[,0,0,0x0,invalid,layout=java.awt.CardLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-11-29 10:33:25.476 org.sleuthkit.autopsy.contentviewers.FileViewer <init>
+INFO: Created ApplicationContentViewer instance: org.sleuthkit.autopsy.contentviewers.FileViewer[,0,0,0x0,invalid,layout=javax.swing.OverlayLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=9,maximumSize=,minimumSize=,preferredSize=]
+2026-11-29 10:33:26.691 org.sleuthkit.autopsy.corecomponents.DataContentTopComponent <init>
+INFO: Created DataContentTopComponent instance: org.sleuthkit.autopsy.corecomponents.DataContentTopComponent[Data Content,0,0,0x0,invalid,layout=javax.swing.BoxLayout,alignmentX=0.0,alignmentY=0.0,border=,flags=256,maximumSize=,minimumSize=,preferredSize=]
+2026-11-29 10:38:02.993 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: happy_holiday.jpg
+2026-11-29 10:50:02.839 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase lambda$readImage$0
+WARNING: ImageIO could not read /img_cfreds_2015_data_leakage_pc.E01/vol_vol3/Users/Public/Desktop/CCleaner.lnk.  It may be unsupported or corrupt: javax.imageio.IIOException: Error reading PNG metadata
+2026-11-29 10:50:08.312 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase lambda$readImage$0
+WARNING: ImageIO could not read /img_cfreds_2015_data_leakage_pc.E01/vol_vol3/Users/Public/Desktop/CCleaner.lnk.  It may be unsupported or corrupt: javax.imageio.IIOException: Error reading PNG metadata
+2026-11-29 10:50:29.339 org.sleuthkit.autopsy.coreutils.StringExtract$StringExtractUnicodeTable init
+INFO: initialized, unicode table loaded
+2026-11-29 10:50:33.733 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase lambda$readImage$0
+WARNING: ImageIO could not read /img_cfreds_2015_data_leakage_pc.E01/vol_vol3/Users/Public/Desktop/CCleaner.lnk.  It may be unsupported or corrupt: javax.imageio.IIOException: Error reading PNG metadata
+2026-11-29 10:53:22.659 org.sleuthkit.autopsy.coreutils.ImageUtils$ReadImageTaskBase lambda$readImage$0
+WARNING: ImageIO could not read /img_cfreds_2015_data_leakage_pc.E01/vol_vol3/Users/Public/Desktop/CCleaner.lnk.  It may be unsupported or corrupt: javax.imageio.IIOException: Error reading PNG metadata
+2026-11-29 11:26:56.609 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Cyber Triage Malware Scanner, version = 1.0.0
+2026-11-29 11:26:56.63 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Central Repository, version = 4.23.1
+2026-11-29 11:26:56.772 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Data Source Integrity, version = 4.23.1
+2026-11-29 11:26:56.921 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = DJI Drone Analyzer, version = 4.23.1
+2026-11-29 11:26:57.06 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Embedded File Extractor, version = 4.23.1
+2026-11-29 11:26:57.066 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Encryption Detection, version = 4.23.1
+2026-11-29 11:26:57.207 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Extension Mismatch Detector, version = 4.23.1
+2026-11-29 11:26:57.318 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = File Type Identification, version = 4.23.1
+2026-11-29 11:26:57.401 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Hash Lookup, version = 4.23.1
+2026-11-29 11:26:57.485 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Interesting Files Identifier, version = 4.23.1
+2026-11-29 11:26:57.603 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Android Analyzer (aLEAPP), version = 4.23.1
+2026-11-29 11:26:57.603 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = iOS Analyzer (iLEAPP), version = 4.23.1
+2026-11-29 11:26:57.748 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = PhotoRec Carver, version = 7.0
+2026-11-29 11:26:57.833 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Picture Analyzer, version = 4.23.1
+2026-11-29 11:26:57.912 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Plaso, version = 4.23.1
+2026-11-29 11:26:58.001 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Virtual Machine Extractor, version = 4.23.1
+2026-11-29 11:26:58.175 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = YARA Analyzer, version = 4.23.1
+2026-11-29 11:26:58.281 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Keyword Search, version = 4.23.1
+2026-11-29 11:26:58.308 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Email Parser, version = 4.23.1
+2026-11-29 11:26:58.337 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader addFactory
+INFO: Found ingest module factory: name = Recent Activity, version = 4.23.1
+2026-11-29 11:26:59.287 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader getIngestModuleFactories
+INFO: Found ingest module factory: name = GPX Parser, version = 1.2
+2026-11-29 11:26:59.292 org.sleuthkit.autopsy.ingest.IngestModuleFactoryLoader getIngestModuleFactories
+INFO: Found ingest module factory: name = Android Analyzer, version = 4.23.1
+2026-11-29 11:27:03.366 com.basistech.df.cybertriage.autopsy.ctapi.CTCloudHttpClient createSSLContext
+INFO: Creating custom SSL context
+2026-11-29 11:27:03.394 com.basistech.df.cybertriage.autopsy.ctapi.CTCloudHttpClient getKeyManagers
+INFO: Using default algorithm to create trust store: SunX509
+2026-11-29 11:27:03.394 com.basistech.df.cybertriage.autopsy.ctapi.CTCloudHttpClient getTrustManagers
+INFO: Using default algorithm to create trust store: PKIX
+2026-11-29 11:27:03.689 com.basistech.df.cybertriage.autopsy.incidentoptions.CTSettings getAppDataLocalDirectory
+INFO: Application Data Path: C:\Users\student\AppData\Local\cybertriage
+2026-11-29 11:30:31.657 org.sleuthkit.autopsy.ingest.IngestMonitor$MonitorTimerAction logMonitoredRootDirectory
+INFO: Monitoring disk space of C:\
+2026-11-29 11:30:31.658 org.sleuthkit.autopsy.ingest.IngestManager startIngestJob
+INFO: Starting ingest job 0 at 1795980631658
+2026-11-29 11:30:31.689 org.sleuthkit.autopsy.ingest.IngestPipelinesConfiguration getInstance
+INFO: Creating ingest module loader instance
+2026-11-29 11:30:32.746 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Starting ingest job in file batch mode (data source = cfreds_2015_data_leakage_pc.E01, data source object ID = 1, job ID = 0)
+2026-11-29 11:33:19.339 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for tier 0 of ingest job (data source = cfreds_2015_data_leakage_pc.E01, data source object ID = 1, job ID = 0)
+2026-11-29 11:33:19.359 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Scheduling ingest tasks for tier 1 of ingest job (data source = cfreds_2015_data_leakage_pc.E01, data source object ID = 1, job ID = 0)
+2026-11-29 11:33:19.359 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for tier 1 of ingest job (data source = cfreds_2015_data_leakage_pc.E01, data source object ID = 1, job ID = 0)
+2026-11-29 11:33:19.361 org.sleuthkit.autopsy.ingest.IngestJobExecutor logInfoMessage
+INFO: Finished all ingest tasks for ingest job (data source = cfreds_2015_data_leakage_pc.E01, data source object ID = 1, job ID = 0)
+2026-11-29 11:33:19.422 org.sleuthkit.autopsy.ingest.IngestManager finishIngestJob
+INFO: Ingest job 0 completed at 1795980799422
+2026-11-29 11:36:27.908 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0212648.jpg
+2026-11-29 11:36:30.132 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0215632.jpg
+2026-11-29 11:36:38.166 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0994392.jpg
+2026-11-29 11:36:39.268 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0998448.jpg
+2026-11-29 11:36:40.497 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0988416.jpg
+2026-11-29 11:36:42.405 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0983288.jpg
+2026-11-29 11:36:45.43 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0223640.jpg
+2026-11-29 11:36:46.377 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0506760.jpg
+2026-11-29 11:36:47.152 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0223624.jpg
+2026-11-29 11:36:58.923 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0987040.jpg
+2026-11-29 11:37:00.405 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0995776.jpg
+2026-11-29 11:37:01.312 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f1001120.jpg
+2026-11-29 11:37:05.187 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0213424.jpg
+2026-11-29 11:37:06.121 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0217240.jpg
+2026-11-29 11:37:07.136 org.sleuthkit.autopsy.contentviewers.FileViewer isSupported
+INFO: Mimetype not known for file: f0214248.jpg
+2026-11-29 12:11:35.644 org.sleuthkit.autopsy.keywordsearch.Server stopLocalSolr
+INFO: Stopping Solr 8 server
+2026-11-29 12:11:35.913 org.sleuthkit.autopsy.keywordsearch.Server runLocalSolr8ControlCommand
+INFO: Setting Solr 8 directory: C:\Program Files\Autopsy-4.23.1\autopsy\solr
+2026-11-29 12:11:35.924 org.sleuthkit.autopsy.keywordsearch.Server runLocalSolr8ControlCommand
+INFO: Running Solr 8 command: [C:\Program Files\Autopsy-4.23.1\autopsy\solr\bin\autopsy-solr.cmd, stop, -k, jjk#09s, -p, 23232] from C:\Program Files\Autopsy-4.23.1\autopsy\solr
+2026-11-29 12:11:36.118 org.sleuthkit.autopsy.keywordsearch.Server runLocalSolr8ControlCommand
+INFO: Finished running Solr 8 command
+2026-11-29 12:11:36.118 org.sleuthkit.autopsy.keywordsearch.Server stopLocalSolr
+INFO: Waiting for Solr server to stop
+2026-11-29 12:11:39.768 org.sleuthkit.autopsy.keywordsearch.Server stopLocalSolr
+INFO: Finished stopping Solr server
+2026-11-29 12:11:39.774 org.sleuthkit.autopsy.core.Installer <init>
+INFO: core installer created
+2026-11-29 12:11:41.429 org.sleuthkit.autopsy.casemodule.Case closeCurrentCase
+INFO: Closing current case Lab12-Data-Leakage (lab12-data-leakage_20261117_193924) in C:\Lab12\Cases\Lab12-Data-Leakage
+2026-11-29 12:11:48.729 org.sleuthkit.autopsy.imagegallery.ImageGalleryController shutDown
+INFO: Shutting down image gallery controller for case Lab12-Data-Leakage (lab12-data-leakage_20261117_193924)
+2026-11-29 12:11:48.883 org.sleuthkit.autopsy.imagegallery.datamodel.DrawableDB close
+INFO: Closing the drawable.db
+2026-11-29 12:11:49.115 org.sleuthkit.autopsy.imagegallery.ImageGalleryController shutDown
+INFO: Completed shut down of image gallery controller for case Lab12-Data-Leakage (lab12-data-leakage_20261117_193924)

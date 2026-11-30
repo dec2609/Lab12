@@ -1,0 +1,155 @@
+[
+  {
+    "figure": 1,
+    "file": "fig-01.png",
+    "sourcePdf": "Bản sao của DFIR (1).pdf",
+    "sourcePage": 1,
+    "sourceFigure": 1,
+    "sourceSha256": "84231E3462E158C3744916818A65BB016AF6E429B89E559FF40C8712F34A7299",
+    "imageSha256": "B32DCB6FB921A4D49FA767942FA595FEBEB939B1046DC81F7EFAC2E071C613C7"
+  },
+  {
+    "figure": 2,
+    "file": "fig-02.png",
+    "sourcePdf": "Bản sao của DFIR (1).pdf",
+    "sourcePage": 2,
+    "sourceFigure": 2,
+    "sourceSha256": "84231E3462E158C3744916818A65BB016AF6E429B89E559FF40C8712F34A7299",
+    "imageSha256": "A381E2D160F61A1A9D18BB3536D775C63FC8A7FCEDAA6131699681BB04061476"
+  },
+  {
+    "figure": 3,
+    "file": "fig-03.png",
+    "sourcePdf": "Bản sao của DFIR (1).pdf",
+    "sourcePage": 3,
+    "sourceFigure": 3,
+    "sourceSha256": "84231E3462E158C3744916818A65BB016AF6E429B89E559FF40C8712F34A7299",
+    "imageSha256": "68C1214D148671BCA412EECE6AFBAB766E353ECE408141828CB9CDB9E6342B4C"
+  },
+  {
+    "figure": 4,
+    "file": "fig-04.png",
+    "sourcePdf": "Bản sao của DFIR.pdf",
+    "sourcePage": 10,
+    "sourceFigure": 6,
+    "sourceSha256": "4B37060D1EC145749DA74949C810DE94BAA70A0B1AFEC893F1A219CFD12FD472",
+    "imageSha256": "C3C3B73346A5469A635713407EB91D4857CBB738ABD763BCE8A2E8A20972A06B"
+  },
+  {
+    "figure": 5,
+    "file": "fig-05.png",
+    "sourcePdf": "Bản sao của DFIR.pdf",
+    "sourcePage": 3,
+    "sourceFigure": 1,
+    "sourceSha256": "4B37060D1EC145749DA74949C810DE94BAA70A0B1AFEC893F1A219CFD12FD472",
+    "imageSha256": "23FC49400DB93B4188549B32B35C45A0C378B4A1B219E254F965A4A358E6B514"
+  },
+  {
+    "figure": 6,
+    "file": "fig-06.png",
+    "sourcePdf": "Bản sao của DFIR.pdf",
+    "sourcePage": 4,
+    "sourceFigure": 2,
+    "sourceSha256": "4B37060D1EC145749DA74949C810DE94BAA70A0B1AFEC893F1A219CFD12FD472",
+    "imageSha256": "64361C1026D023DEEF975B729D4C6CF8B240EB0ACD3B203BCEDE2745FD0E39F0"
+  },
+  {
+    "figure": 7,
+    "file": "fig-07.png",
+    "sourcePdf": "Bản sao của DFIR.pdf",
+    "sourcePage": 5,
+    "sourceFigure": 3,
+    "sourceSha256": "4B37060D1EC145749DA74949C810DE94BAA70A0B1AFEC893F1A219CFD12FD472",
+    "imageSha256": "DE0DE78894A042BE505B8F327B026CB5668ED3E38BCB6BAF3AD55F6BFB89AD8A"
+  },
+  {
+    "figure": 8,
+    "file": "fig-08.png",
+    "sourcePdf": "Bản sao của DFIR.pdf",
+    "sourcePage": 7,
+    "sourceFigure": 4,
+    "sourceSha256": "4B37060D1EC145749DA74949C810DE94BAA70A0B1AFEC893F1A219CFD12FD472",
+    "imageSha256": "6C534BFCC23DAA2370D14F74F34D4D1530F0C1F8F1B0EB984AAE909FE9BD8341"
+  },
+  {
+    "figure": 9,
+    "file": "fig-09.png",
+    "sourcePdf": "Bản sao của DFIR.pdf",
+    "sourcePage": 8,
+    "sourceFigure": 5,
+    "sourceSha256": "4B37060D1EC145749DA74949C810DE94BAA70A0B1AFEC893F1A219CFD12FD472",
+    "imageSha256": "52A8AEB41C8C2BB7A2241F83A3E446E9E024DC556C21620CB4A3A0C1C1A34A2D"
+  },
+  {
+    "figure": 10,
+    "file": "fig-10.png",
+    "sourcePdf": "Bản sao của DFIR.pdf",
+    "sourcePage": 12,
+    "sourceFigure": 7,
+    "sourceSha256": "4B37060D1EC145749DA74949C810DE94BAA70A0B1AFEC893F1A219CFD12FD472",
+    "imageSha256": "9E8CB7679D8D050D0722333174D732F5F6639E2BDEAE6563FDEAD60D1BD28101"
+  },
+  {
+    "figure": 11,
+    "file": "fig-11.png",
+    "sourcePdf": "Bản sao của DFIR.pdf",
+    "sourcePage": 14,
+    "sourceFigure": 8,
+    "sourceSha256": "4B37060D1EC145749DA74949C810DE94BAA70A0B1AFEC893F1A219CFD12FD472",
+    "imageSha256": "8E930DC58B530D707C9B936BC4B240D3101890206CD1714119AF5FD48256D710"
+  },
+  {
+    "figure": 12,
+    "file": "fig-12.png",
+    "sourcePdf": "BÁO CÁO KẾT QUẢ THỰC HÀNH LAB 12.pdf",
+    "sourcePage": 4,
+    "sourceFigure": 1,
+    "sourceSha256": "B782D12182E32031EBACAF9B42AAF504EA50F5C96AACE67D61175730988F9482",
+    "imageSha256": "565980005A4CB0A7AE51FD9C748E9E67C4D8253ECD195F7A1148A85106992E35"
+  },
+  {
+    "figure": 13,
+    "file": "fig-13.png",
+    "sourcePdf": "BÁO CÁO KẾT QUẢ THỰC HÀNH LAB 12.pdf",
+    "sourcePage": 6,
+    "sourceFigure": 2,
+    "sourceSha256": "B782D12182E32031EBACAF9B42AAF504EA50F5C96AACE67D61175730988F9482",
+    "imageSha256": "3D77D7E4601EA0955B832E93DEDA5CDD72434B75576226444676164D1057868B"
+  },
+  {
+    "figure": 14,
+    "file": "fig-14.png",
+    "sourcePdf": "BÁO CÁO KẾT QUẢ THỰC HÀNH LAB 12.pdf",
+    "sourcePage": 7,
+    "sourceFigure": 3,
+    "sourceSha256": "B782D12182E32031EBACAF9B42AAF504EA50F5C96AACE67D61175730988F9482",
+    "imageSha256": "C7AE85F0C0E6713CED5FFE9F4B1AEAF2827992EFBAD837FC40A52B17C61E548C"
+  },
+  {
+    "figure": 15,
+    "file": "fig-15.png",
+    "sourcePdf": "BÁO CÁO KẾT QUẢ THỰC HÀNH LAB 12.pdf",
+    "sourcePage": 9,
+    "sourceFigure": 4,
+    "sourceSha256": "B782D12182E32031EBACAF9B42AAF504EA50F5C96AACE67D61175730988F9482",
+    "imageSha256": "C194A744BC548F3E559E75CF737EBAC9512DE9DCD82EEC0EBA2A34C1908D2150"
+  },
+  {
+    "figure": 16,
+    "file": "fig-16.png",
+    "sourcePdf": "BÁO CÁO KẾT QUẢ THỰC HÀNH LAB 12.pdf",
+    "sourcePage": 10,
+    "sourceFigure": 5,
+    "sourceSha256": "B782D12182E32031EBACAF9B42AAF504EA50F5C96AACE67D61175730988F9482",
+    "imageSha256": "D224E22D677942F3E368169A8AAAA9DA57D5A725068FD315E4CF19CFAF98D08C"
+  },
+  {
+    "figure": 17,
+    "file": "fig-17.png",
+    "sourcePdf": "BÁO CÁO KẾT QUẢ THỰC HÀNH LAB 12.pdf",
+    "sourcePage": 11,
+    "sourceFigure": 6,
+    "sourceSha256": "B782D12182E32031EBACAF9B42AAF504EA50F5C96AACE67D61175730988F9482",
+    "imageSha256": "73E01A4822C808D601F8FAD430FDB75B7A38DB6B52F7CF0F3D6EC8EDB47B0DF8"
+  }
+]
