@@ -16,9 +16,11 @@
 
 ## 1. Thông tin chung
 
-**Nhóm/lớp:** [CẦN ĐIỀN]. **Họ tên đầy đủ, MSSV:** người làm phần Prefetch [CẦN ĐIỀN]; Tuyết [CẦN ĐIỀN]; Trâm [CẦN ĐIỀN]. **Ngày thực hiện:** [CẦN ĐIỀN theo nhật ký]. **Bộ chứng cứ:** NIST CFReDS Data Leakage Case, ảnh PC Windows 7, EnCase E01–E04.
+**Bản Public của bài thực hành nhóm Lab12.** Thông tin hành chính (họ tên đầy đủ, MSSV, lớp, số nhóm) được hoàn thiện trong bản nộp riêng cho giảng viên, không công bố thêm ở đây. **Thời gian thực hiện:** giữ theo từng dấu mốc nguồn ở mục 4; chưa đủ nhật ký để xác định một ngày thực hiện chung. **Bộ chứng cứ:** NIST CFReDS Data Leakage Case, ảnh PC Windows 7, EnCase E01–E04.
 
-Đã đối chiếu trực tiếp đề `DIGITALFORENSICS_HANDSON_ban_sua.pdf`: Lab 12 trang 25–26; mẫu Phiếu Lab mục 1.2 trang 8; bộ chứng cứ mục 1.3 trang 8–9. **LastRun là flag**. Prefetch là phần chính; UserAssist/LNK, Google Drive và carving là kiểm chứng mở rộng. Phần thân bố trí bốn trang; phụ lục tách riêng. Nguồn A/B/C và số hình thống nhất được khai báo ở phụ lục.
+Ba mục tiêu bàn giao: **Integrity** (giữ nguyên và đối chiếu hash), **Reproducibility** (quy trình, công cụ và script chạy lại), **Traceability** (kết luận liên kết tới artifact, CSV/log và hình). Xem [README](../README.md) và [kiểm tra bàn giao](Lab12-report-review-notes.md#handover-checks).
+
+Đã đối chiếu trực tiếp đề `DIGITALFORENSICS_HANDSON_ban_sua.pdf`: Lab 12 trang 25–26; mẫu Phiếu Lab mục 1.2 trang 8; bộ chứng cứ mục 1.3 trang 8–9. **LastRun là flag**. Prefetch là phần chính; UserAssist/LNK, Google Drive và carving là kiểm chứng mở rộng. Phần thân dự kiến bốn trang, phụ lục tách riêng; cần kiểm tra phân trang khi xuất PDF sau cập nhật. Nguồn A/B/C và số hình thống nhất được khai báo ở phụ lục.
 
 ## 2. Tiếp nhận chứng cứ
 
@@ -31,7 +33,7 @@ Tên đầy đủ các phần là `cfreds_2015_data_leakage_pc.E01` đến `.E04
 | E03 | 2147469124 | `F45A0CD89B1F1A6A805771014F2DCEF42497BA421C7EDF1597EE50B5CA6C0B3C` |
 | E04 | 1382823825 | `33CD294E44BE91C5147296675FDBB40C270471480C4A1998D3A59FEA3D944099` |
 
-Đây là đối chiếu **hai bảng đã lưu**, không phải tính lại ảnh đĩa tại lần tổng hợp: `Evidence/` hiện trống. Hash [Prefetch trích xuất](Prefetch/prefetch-sha256.csv) là phép kiểm khác: 130/130 tệp hiện có khớp, gồm 35 tệp rỗng. Hash Registry ở B, trang 12, Hình 7 chỉ ghi nhận bản trích xuất, chưa có hash độc lập của hive trong ảnh để so sánh. **[CẦN BỔ SUNG]** nhật ký tiếp nhận và cách bảo đảm chỉ đọc; hash khớp không thay thế minh chứng thao tác chỉ đọc theo đề.
+Đây là đối chiếu **hai bảng đã lưu**, không phải tính lại ảnh đĩa tại lần tổng hợp: `Evidence/` hiện trống. Hash [Prefetch trích xuất](Prefetch/prefetch-sha256.csv) là phép kiểm khác: 130/130 tệp hiện có khớp, gồm 35 tệp rỗng. Hash Registry ở B, trang 12, Hình 7 chỉ ghi nhận bản trích xuất, chưa có hash độc lập của hive trong ảnh để so sánh. **Giới hạn hồ sơ:** chưa có nhật ký tiếp nhận đầy đủ và minh chứng cách bảo đảm chỉ đọc; hash khớp không thay thế minh chứng thao tác chỉ đọc theo đề.
 
 ## 3. Công cụ, phiên bản và múi giờ hiển thị
 
@@ -40,7 +42,7 @@ Tên đầy đủ các phần là `cfreds_2015_data_leakage_pc.E01` đến `.E04
 | Autopsy | A/B và case đã lưu: **4.23.1**; ảnh phần Trâm: **4.3.0** | A/B hiển thị **PDT**; phần Trâm hiển thị **UTC** trên danh sách tệp; đây là metadata hệ thống tệp |
 | PECmd | Log sinh CSV gốc: **2026.10.3**; B trang 2 khai **2026.11.0**, chưa có log lượt đó | Giữ nguyên `LastRun`/`RunTime` CSV, chưa gán múi giờ |
 | Registry Explorer | **2026.10.2**, Hình 7–9 | Giữ nguyên Last Executed; chưa xác minh cách chuẩn hóa giữa công cụ và PECmd |
-| Windows 11 VM, PowerShell | Hình 11: VM đặt `Pacific Standard Time`, BaseUtcOffset `-08:00`; **[CẦN ĐIỀN phiên bản PowerShell]** | Cấu hình VM không tự chứng minh múi giờ hệ thống gốc hoặc timestamp của công cụ |
+| Windows 11 VM, PowerShell | Hình 11: VM đặt `Pacific Standard Time`, BaseUtcOffset `-08:00`; **phiên bản PowerShell của VM gốc chưa được xác minh** | Cấu hình VM không tự chứng minh múi giờ hệ thống gốc hoặc timestamp của công cụ |
 
 Log Google Drive ghi rõ `-0400`, nên giữ offset này. Không quy đổi giờ PECmd từ múi giờ VM, không dùng thời gian tạo/sửa bản trích xuất năm 2026 làm giờ vụ việc năm 2015.
 
@@ -52,12 +54,12 @@ Thời gian dưới đây là dấu mốc nguồn, **không phải** timestamp t
 
 | Thời gian theo nguồn | Thao tác/lệnh | Kết quả | Hình/căn cứ |
 | --- | --- | --- | --- |
-| [CẦN ĐIỀN lúc nhận] | Tính SHA-1 và SHA-256 E01–E04 | Bốn `NISTMatch=True`; lưu bảng trước | `image-hashes-before.csv` |
-| [CẦN ĐIỀN lúc trích xuất] | Autopsy: `vol3/Windows/Prefetch` → Extract | Bản sao dưới `Extracted/Prefetch/` | Hình 1 |
+| Chưa có timestamp tiếp nhận trong nguồn bàn giao | Tính SHA-1 và SHA-256 E01–E04 | Bốn `NISTMatch=True`; lưu bảng trước | `image-hashes-before.csv` |
+| Chưa có timestamp thao tác trích xuất | Autopsy: `vol3/Windows/Prefetch` → Extract | Bản sao dưới `Extracted/Prefetch/` | Hình 1 |
 | Tên log: `20261118035216`, múi giờ chưa rõ | `PECmd.exe -d C:\Lab12\Extracted --csv C:\Lab12\Results\Prefetch --csvf prefetch-summary.csv` | **Processed 95 out of 95 files**, summary/timeline đều 95 dòng | Console gốc; Hình 2, 4 |
 | 29/11/2026, theo ngày chụp VM ở B | Trích `Users/informant/NTUSER.DAT`, đọc UserAssist, tính SHA-256 | Hai mục shortcut; ghi hash hive/log | Hình 5–11 |
 | 29–30/11/2026, theo ngày chụp VM ở C | Duyệt Google Drive và Public Desktop; xem metadata/Hex | JPG có dấu vết tên; đích Eraser đọc được | Hình 12–17 |
-| [CẦN ĐIỀN lúc kiểm tra cuối] | Tính SHA-256 ảnh sau phân tích | Ghép tên với bảng trước: 4/4 khớp | `image-hashes-after.csv` |
+| Chưa có timestamp kiểm tra cuối | Tính SHA-256 ảnh sau phân tích | Ghép tên với bảng trước: 4/4 khớp | `image-hashes-after.csv` |
 
 Lệnh trên là lượt NIST gốc, tách khỏi pilot 7-Zip Windows 11. Script [run-pecmd.ps1](../scripts/run-pecmd.ps1) dùng đường dẫn tương đối, ghi lần mới vào thư mục riêng; đã kiểm tra cú pháp và giả lập, **chưa chạy lại bằng PECmd thật** trên bản repo do thiếu executable.
 
@@ -126,7 +128,7 @@ SHA-256 E01–E04 trong hai bảng **khớp 4/4**, giá trị đầy đủ ở m
 
 **Đã chứng minh trong phạm vi nguồn:** ba EXE có dấu vết thực thi và flag như bảng 5.1; hồ sơ informant có UserAssist hai shortcut theo ảnh Tuyết; log ghi upload và đồng bộ xóa hai tên tệp; ảnh Trâm cho thấy mục JPG 0 byte, Unallocated. **Chưa chứng minh:** người trực tiếp chạy, tác vụ xóa của Eraser/CCleaner, tính mật của dữ liệu, đích CCleaner.lnk, khôi phục đầy đủ hai tệp hoặc thứ tự liên nguồn khi chưa xác minh múi giờ.
 
-**Trước khi nộp:** điền thông tin nhóm/ngày và phiên bản PowerShell; hoàn thiện giờ thao tác/tiếp nhận và minh chứng làm việc chỉ đọc; rà ảnh CCleaner Hex. Các hạn chế mở rộng được giữ nguyên, không tự bổ sung kết quả. Đã có ảnh Prefetch, Excel, upload, UserAssist, Eraser Hex và metadata JPG để đưa vào phụ lục. Giữ nguyên ba PDF nguồn, CSV, log và chứng cứ.
+**Phạm vi bàn giao:** thông tin hành chính thuộc bản nộp riêng; giờ tiếp nhận/thao tác, phiên bản PowerShell và minh chứng chỉ đọc chưa có đủ nguồn xác nhận. Ảnh CCleaner Hex vẫn cần làm rõ nếu muốn kết luận thêm. Các điểm này được công bố là giới hạn, không thay bằng mốc giờ hoặc kết quả suy đoán. Đã có ảnh Prefetch, Excel, upload, UserAssist, Eraser Hex và metadata JPG trong phụ lục. Giữ nguyên PDF nguồn, CSV, log và chứng cứ; bản Markdown không thay thế kiểm tra phân trang PDF nộp riêng.
 
 <div class="page-break"></div>
 

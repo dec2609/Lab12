@@ -1,6 +1,14 @@
-# Only the four NIST PC image segments and the PECmd executable are excluded.
+# Original download exclusions (kept for explicit evidence/tool filenames).
 /Evidence/cfreds_2015_data_leakage_pc.E01
 /Evidence/cfreds_2015_data_leakage_pc.E02
 /Evidence/cfreds_2015_data_leakage_pc.E03
 /Evidence/cfreds_2015_data_leakage_pc.E04
 /Tools/PECmd/PECmd.exe
+
+# Local preparation and new runs; existing tracked evidence remains unchanged.
+/Evidence/
+/Tools/PECmd/
+/Downloads/
+/Cases/LocalRuns/
+/Extracted/LocalRuns/
+/Results/Prefetch/runs/
